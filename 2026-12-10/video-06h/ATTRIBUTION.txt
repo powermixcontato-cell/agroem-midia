@@ -1,0 +1,7 @@
+p1	CSIRO ScienceImage 4314 Spraying oranges in an orchard at Griffith NSW 2002.jpg	Gregory Heath, CSIRO	CC BY 3.0
+p2	Berlaymont building 2015.jpg	Andersen Pecorone	CC BY 2.0
+p3	Orange plant.JPG	Irvin calicut	CC BY-SA 3.0
+p4	Navio desembarca do Porto de Santos.jpg	Guilhermeguerraoc	CC BY-SA 4.0
+p5	Berlaymont building-.jpg	Yair Haklai	CC BY-SA 4.0
+p6	Citrus sinensis 7zz.jpg	Photo by David J. Stang	CC BY-SA 4.0
+p7	An orange plant 3.jpg	Ssemmanda will	CC BY-SA 4.0
